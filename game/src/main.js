@@ -246,7 +246,7 @@ function loseFish(kind) {
   G.lure = null;
   G.mode = G.pendingSummary ? 'summary' : 'aim';
   if (G.pendingSummary) { G.pendingSummary = false; G.clock = G.dayEnd; }
-  advanceClock(6 / 60);
+  if (G.mode !== 'summary') advanceClock(6 / 60);
 }
 
 function resolveCatch(keep) {
